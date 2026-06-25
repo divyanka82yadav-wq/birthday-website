@@ -1,0 +1,123 @@
+<!Doctype> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-width,
+initial-scale=1.0">
+    <title> Final Surprise</title>
+   
+  <link rel="stylesheet"  href="style.css">
+<nav>
+         <h2> 🎁Happy  Birthday 🎁</h2>
+          <ul>
+                 <li><a href="index.html"> Home </a></li>
+                  <li><a href="about.html"> About</a></li>
+                  <li><a href="memories.html"> memories </a></li> 
+                   <li><a href="wishes.html"> Wishes </a></li>
+                    <li><a href="surprise.html"> Surprise</a></li>
+           </ul>
+     </nav>
+
+<style>
+ 
+body{
+background:linear-gradient(135deg,#ffb6c1,#ffe4ec);
+font-family:Arial,sans-serif;o
+text-align:center;
+}
+
+.surprise{
+padding:50px 20px;
+}
+
+.gift{
+width:220px;
+cursor:pointer;
+transition:5s;
+}
+
+.gift:hover{
+transform:scale(1.1);
+}
+
+#content{
+display:none;
+margin-top:30px;
+animation:fade 2s;
+}
+
+video{
+width:90%;
+max-width:500px;
+border-radius:20px;
+box-shadow:0 0 20px pink;
+}
+
+h1{
+color:#ff1493;
+}
+
+h2{
+color:#d63384;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+</style>
+</head>
+
+<body>
+
+
+<section class="surprise">
+<h1> 🎁 Final Surprise 🎁 </h1>
+
+<p> Click the gift to open your surprise... </p>
+
+<img src="gift.jpeg"  class="gift" Onclick="openGift()">
+
+<div i="content">
+<h1> 🎊 Surprise🎊 </h1>
+<p style="font-size:22px;">
+
+Your real gift isn't inside the website...❤
+</p>
+
+<h2> jaldi aaja gao se...<br>
+🎁 Gift tera intzar kar raha hai! ❤  </h2>
+
+<br> 
+<video controls>
+<source src="video.mp4"  type="video/mp4">
+
+</video>
+
+<br> <br> 
+
+<p style="font-size:20px">
+💝  Happy Birthday Once Again💝
+<br> <br>
+
+Thankyou for always being there. You are truly special. May all your dreams come true.💖🥳🤗
+</p>
+</div>
+</section>
+
+<script>
+
+function openGift(){
+document.querySelector(".gift").style.display="none";
+
+document.getElementById("content").style.display="block";
+
+alert("Surprise!  jaldi aaja gao se...
+🎁 Gift tera intzar kar raha hai! ❤ ");
+}
+
+</script>
+</body>
+</html>

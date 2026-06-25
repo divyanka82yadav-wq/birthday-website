@@ -1,0 +1,137 @@
+<!Doctype> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-width,
+initial-scale=1.0">
+    <title> Happy Birthday </title>
+   
+  <link rel="stylesheet"  href="style.css">
+</head>
+
+<body>
+    <nav>
+         <h2> 🎁Happy  Birthday 🎁</h2>
+          <ul>
+                 <li><a href="index.html"> Home </a></li>
+                  <li><a href="about.html"> About</a></li>
+                  <li><a href="memories.html"> memories </a></li> 
+                   <li><a href="wishes.html"> Wishes </a></li>
+                    <li><a href="surprise.html"> Surprise</a></li>
+           </ul>
+     </nav>
+
+<section class="hero">
+<h1> Happy Birthday Mayank</h1>
+
+<hr class="birthday-line">
+
+<p>    Today is all about celebrating  You! A day filled with love,laughter,happiness, and beautiful memories.
+<br>
+✨ I made this little website especially for you.
+Inside, You'll find heartfelt wishes, our favorite memories, and a special surprise waiting just for you.
+<br>
+Thankyou for always being there.   
+You deserve all the happiness and love in the world.
+</p>
+
+<img src="frnt.jpeg"  alt ="Birthday">
+ <br> <br>
+<a href="about.html" calss="btn">
+Start the Journey❤
+</a>
+
+</section>
+
+<<section class="countdown">
+<h2> Special Day🥧 </h2>
+
+<div id="timer">
+ <h3> loading...</h3>
+</div>
+</section>
+
+<footer>
+
+<p> 
+Made with love❤ just for you.
+</p>
+</footer>
+<script> 
+
+window.onload = function () {
+alert(" ✨Welcome to the Birthday website! ❤ ");
+};
+
+const timer = 
+document.getElementById("timer");
+ 
+if (timer) {
+
+const birthday = new Date("june 26, 2026 
+00:00:00").getTime();
+
+setInterval(function() {
+
+const now = new Date().getTime();
+const distance = birthday - now;
+
+const days = Math.floor(distance/(1000 * 60 * 60 * 24));
+const  hours = Math.floor((distance % (1000 * 60 * 60 *  24)) / (1000 * 60 *  60));
+const minutes = Math.floor((distance % (1000  *  60  *  60)) / (1000 * 60));
+const seconds = Math.floor((distance % (1000  *  60)) / 1000);
+
+
+timer.innerHTML =
+`🥧 ${days} Days ${hours} Hours ${minutes} Minutes ${seconds} Seconds`;
+
+if (distance < 0) {
+timer.innerHTML = "🎉 Happy Birthday! ❤ ";
+}
+};1000);
+
+}
+
+function openGift() {
+
+let gift = 
+document.querySelector(".gift");
+let content = 
+document.getElementById("content");
+
+if (gift) gift.style.display = "none";
+if (content) content.style.display = "block";
+
+alert("🎁 jaldi aaja gao se...\🎁 Gift tera intzar kar raha hai! ❤ ");
+}
+
+function createHeart() {
+
+const heart = 
+document.createElement("div");
+heart.innerHTML = "❤";
+
+heart.style.position = "fixed";
+heart.style.left = Math.random()  * 100 +  "vw";
+heart.style.top = "100vh";
+heart.style.fontSize = (20 + Math.random()  * 20)  +"px";
+heart.style.animation = "float 5s linear";
+heart.sytle.pointerEvents = "none";
+
+document.body.appendChild(heart);
+
+setTimeout(() => {
+heart.remove();
+},5000);
+}
+
+setInterval(createHeart,800);
+
+ </script>
+
+</body>
+</html>
+
+
+          
